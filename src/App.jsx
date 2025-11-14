@@ -459,8 +459,7 @@ export default function App() {
                   </div>
                   <h3 className="text-lg font-semibold">Call Us</h3>
                 </div>
-                <p className="text-2xl font-bold text-cyan-400">(+27) 82 579 6855</p>
-                <p className="text-gray-400">(+27) 81 729 5555</p>
+                <p className="text-2xl font-bold text-cyan-400">+251947474287</p>
               </div>
               {/* Email Us Card */}
               <div className="bg-gray-800/50 p-6 rounded-xl border border-gray-700">
